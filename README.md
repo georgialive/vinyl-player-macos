@@ -13,6 +13,8 @@ A record-player inspired Spotify widget for your desktop. Vinyl Player shows liv
 
 Requirements: macOS 14 or newer, Spotify for Mac installed and running, and permission for Vinyl Player to control Spotify.
 
+[☕ Buy me a coffee](https://buy.stripe.com/bJe00iagrf9o1LceU4fYY00) — a one-time, optional tip supporting my independent software development work.
+
 ## Build from source
 
 Download [VinylPlayer-Source.zip](VinylPlayer-Source.zip), unzip it, and open RecordPlayer.xcodeproj in Xcode. Choose the RecordPlayer scheme and My Mac, then click Run. No Apple Developer account, Spotify API key, or Spotify Premium subscription is required to build and run locally.
